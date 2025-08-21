@@ -1,0 +1,327 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Beauty Haven</title>
+    <link rel="icon" type="image/x-icon" href="imgs/favico.png">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Nothing+You+Could+Do&display=swap" rel="stylesheet">
+    <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+    <link rel="stylesheet" href="https://unpkg.com/aos@next/dist/aos.css">
+    <style>
+        :root {
+            font-family: 'Inter', sans-serif;
+        }
+
+        body,
+        html {
+            scroll-behavior: smooth !important;
+        }
+        /* Custom image sizing */
+        .hero-img {
+            max-width: 500px;
+            width: 100%;
+            height: auto;
+        }
+        .product-img {
+            max-width: 300px;
+            width: 100%;
+            height: auto;
+        }
+        .blog-img {
+            max-width: 400px;
+            width: 100%;
+            height: auto;
+        }
+    </style>
+</head>
+
+<body class="antialiased px-4 md:px-0">
+    <!-- Header with navigation -->
+    <header class="py-6 shadow">
+        <div class="mx-auto sm:px-7 px-4 max-w-screen-xl flex items-center">
+            <a href="/index.html" style="font-family: 'Nothing You Could Do', cursive;" class="text-2xl font-bold">Beauty Haven</a>
+            <nav class="ml-10 space-x-6 hidden md:block">
+                <a href="#hero" class="text-gray-700 hover:text-gray-900">Home</a>
+                <a href="#products" class="text-gray-700 hover:text-gray-900">Products</a>
+                <a href="#blog" class="text-gray-700 hover:text-gray-900">Blog</a>
+                <a href="#reviews" class="text-gray-700 hover:text-gray-900">Reviews</a>
+                <a href="#contact" class="text-gray-700 hover:text-gray-900">Contact</a>
+            </nav>
+            <button class="ml-auto bg-black rounded-lg hover:bg-black/80 duration-300 transition-colors border border-transparent px-4 py-2 flex items-center gap-2">
+                <i class="bi bi-cart-fill text-white"></i>
+                <span class="text-white">Cart</span>
+            </button>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="hero" class="py-16">
+        <div class="mx-auto sm:px-7 px-4 max-w-screen-lg flex flex-col md:flex-row items-center gap-10">
+            <div data-aos="fade-right" class="flex-shrink-0">
+                <img class="hero-img" src="https://images.unsplash.com/photo-1679580950909-043ee746deec?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3MzQ0MzV8MHwxfHNlYXJjaHw5fHwlMjJjb3NtZXRpY3MlMjJ8ZW58MHx8fHwxNzU1NzQ5OTQyfDA&ixlib=rb-4.1.0&q=80&w=1080" alt="Beauty Inspiration">
+            </div>
+            <div data-aos="fade-left">
+                <h1 class="text-3xl md:text-5xl font-bold pb-4">
+                    Welcome to <span style="font-family: 'Nothing You Could Do', cursive;">Beauty Haven</span>
+                </h1>
+                <p class="text-xl pb-6">
+                    Discover our curated collection of premium beauty products. From makeup kits to skincare essentials, find everything to enhance your natural beauty.
+                </p>
+                <a href="#products" class="inline-block text-white bg-black rounded-lg hover:bg-black/80 duration-300 transition-colors border border-transparent px-8 py-3">
+                    Shop Now <i class="bi bi-arrow-right"></i>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Products Section -->
+    <section id="products" class="py-16 bg-[#f1f1f1]">
+        <div class="mx-auto sm:px-7 px-4 max-w-screen-xl">
+            <h2 class="text-3xl md:text-5xl font-bold text-center pb-10">
+                Our Beauty Collections
+            </h2>
+            <div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-8">
+                <!-- Product 1 -->
+                <div class="bg-white p-4 rounded shadow" data-aos="fade-up">
+                    <img class="product-img mx-auto" src="https://images.unsplash.com/photo-1580680639256-d811d0dc7f98?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3MzQ0MzV8MHwxfHNlYXJjaHwxfHwlMjJjb3NtZXRpY3MlMjJ8ZW58MHx8fHwxNzU1NzQ5OTQyfDA&ixlib=rb-4.1.0&q=80&w=1080" alt="Black and Brown Make Up Kit">
+                    <h3 class="mt-4 font-semibold text-lg">Makeup Kit</h3>
+                    <p class="text-sm text-gray-600">A complete kit with rich pigments and durable formulas.</p>
+                    <p class="mt-2 font-bold">$29.99</p>
+                    <button class="mt-4 w-full bg-black text-white rounded-lg py-2 hover:bg-black/80 transition-colors">Add to Cart</button>
+                </div>
+                <!-- Product 2 -->
+                <div class="bg-white p-4 rounded shadow" data-aos="fade-up" data-aos-delay="100">
+                    <img class="product-img mx-auto" src="https://images.unsplash.com/photo-1580680849904-ccd88a99fd94?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3MzQ0MzV8MHwxfHNlYXJjaHwyfHwlMjJjb3NtZXRpY3MlMjJ8ZW58MHx8fHwxNzU1NzQ5OTQyfDA&ixlib=rb-4.1.0&q=80&w=1080" alt="White and Brown Labeled Soft Tubes">
+                    <h3 class="mt-4 font-semibold text-lg">Skincare Tubes</h3>
+                    <p class="text-sm text-gray-600">Premium soft tubes for moisturizers and serums.</p>
+                    <p class="mt-2 font-bold">$19.99</p>
+                    <button class="mt-4 w-full bg-black text-white rounded-lg py-2 hover:bg-black/80 transition-colors">Add to Cart</button>
+                </div>
+                <!-- Product 3 -->
+                <div class="bg-white p-4 rounded shadow" data-aos="fade-up" data-aos-delay="200">
+                    <img class="product-img mx-auto" src="https://images.unsplash.com/photo-1580680509485-700d2765662f?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3MzQ0MzV8MHwxfHNlYXJjaHwzfHwlMjJjb3NtZXRpY3MlMjJ8ZW58MHx8fHwxNzU1NzQ5OTQyfDA&ixlib=rb-4.1.0&q=80&w=1080" alt="Black and Silver Nail Polish Bottle">
+                    <h3 class="mt-4 font-semibold text-lg">Nail Polish</h3>
+                    <p class="text-sm text-gray-600">Elegant shades with a long-lasting high shine.</p>
+                    <p class="mt-2 font-bold">$14.99</p>
+                    <button class="mt-4 w-full bg-black text-white rounded-lg py-2 hover:bg-black/80 transition-colors">Add to Cart</button>
+                </div>
+                <!-- Product 4 -->
+                <div class="bg-white p-4 rounded shadow" data-aos="fade-up" data-aos-delay="300">
+                    <img class="product-img mx-auto" src="https://images.unsplash.com/photo-1580680639215-9c77be204747?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3MzQ0MzV8MHwxfHNlYXJjaHw0fHwlMjJjb3NtZXRpY3MlMjJ8ZW58MHx8fHwxNzU1NzQ5OTQyfDA&ixlib=rb-4.1.0&q=80&w=1080" alt="White and Gray Calvin Klein Perfume Bottle">
+                    <h3 class="mt-4 font-semibold text-lg">Designer Perfume</h3>
+                    <p class="text-sm text-gray-600">A subtle, elegant scent for everyday wear.</p>
+                    <p class="mt-2 font-bold">$49.99</p>
+                    <button class="mt-4 w-full bg-black text-white rounded-lg py-2 hover:bg-black/80 transition-colors">Add to Cart</button>
+                </div>
+                <!-- Product 5 -->
+                <div class="bg-white p-4 rounded shadow" data-aos="fade-up">
+                    <img class="product-img mx-auto" src="https://images.unsplash.com/photo-1580680509470-366c82aac5d3?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3MzQ0MzV8MHwxfHNlYXJjaHw1fHwlMjJjb3NtZXRpY3MlMjJ8ZW58MHx8fHwxNzU1NzQ5OTQyfDA&ixlib=rb-4.1.0&q=80&w=1080" alt="Black and Pink Perfume Bottle">
+                    <h3 class="mt-4 font-semibold text-lg">Exotic Perfume</h3>
+                    <p class="text-sm text-gray-600">A bold fragrance that leaves a lasting impression.</p>
+                    <p class="mt-2 font-bold">$39.99</p>
+                    <button class="mt-4 w-full bg-black text-white rounded-lg py-2 hover:bg-black/80 transition-colors">Add to Cart</button>
+                </div>
+                <!-- Product 6 -->
+                <div class="bg-white p-4 rounded shadow" data-aos="fade-up" data-aos-delay="100">
+                    <img class="product-img mx-auto" src="https://images.unsplash.com/photo-1580680639308-36ecfd3608b8?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3MzQ0MzV8MHwxfHNlYXJjaHw2fHwlMjJjb3NtZXRpY3MlMjJ8ZW58MHx8fHwxNzU1NzQ5OTQyfDA&ixlib=rb-4.1.0&q=80&w=1080" alt="Black and White Labeled Bottle">
+                    <h3 class="mt-4 font-semibold text-lg">Luxury Serum</h3>
+                    <p class="text-sm text-gray-600">Revitalize your skin with our concentrated formula.</p>
+                    <p class="mt-2 font-bold">$24.99</p>
+                    <button class="mt-4 w-full bg-black text-white rounded-lg py-2 hover:bg-black/80 transition-colors">Add to Cart</button>
+                </div>
+                <!-- Product 7 -->
+                <div class="bg-white p-4 rounded shadow" data-aos="fade-up" data-aos-delay="200">
+                    <img class="product-img mx-auto" src="https://images.unsplash.com/photo-1613064150195-6eb844b84815?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3MzQ0MzV8MHwxfHNlYXJjaHw3fHwlMjJjb3NtZXRpY3MlMjJ8ZW58MHx8fHwxNzU1NzQ5OTQyfDA&ixlib=rb-4.1.0&q=80&w=1080" alt="Pink and White Plastic Tube Bottle">
+                    <h3 class="mt-4 font-semibold text-lg">Hydrating Cream</h3>
+                    <p class="text-sm text-gray-600">Nourish and hydrate your skin with a gentle formula.</p>
+                    <p class="mt-2 font-bold">$34.99</p>
+                    <button class="mt-4 w-full bg-black text-white rounded-lg py-2 hover:bg-black/80 transition-colors">Add to Cart</button>
+                </div>
+                <!-- Product 8 -->
+                <div class="bg-white p-4 rounded shadow" data-aos="fade-up" data-aos-delay="300">
+                    <img class="product-img mx-auto" src="https://images.unsplash.com/photo-1581132578702-92b6d43a9fee?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3MzQ0MzV8MHwxfHNlYXJjaHw4fHwlMjJjb3NtZXRpY3MlMjJ8ZW58MHx8fHwxNzU1NzQ5OTQyfDA&ixlib=rb-4.1.0&q=80&w=1080" alt="Black and Pink Makeup Kit">
+                    <h3 class="mt-4 font-semibold text-lg">Artistic Palette</h3>
+                    <p class="text-sm text-gray-600">Unleash your creativity with our vibrant makeup palette.</p>
+                    <p class="mt-2 font-bold">$44.99</p>
+                    <button class="mt-4 w-full bg-black text-white rounded-lg py-2 hover:bg-black/80 transition-colors">Add to Cart</button>
+                </div>
+                <!-- Product 9 -->
+                <div class="bg-white p-4 rounded shadow" data-aos="fade-up" data-aos-delay="50">
+                    <img class="product-img mx-auto" src="https://images.unsplash.com/photo-1679584352584-f07655bbadea?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3MzQ0MzV8MHwxfHNlYXJjaHwxMHx8JTIyY29zbWV0aWNzJTIyfGVufDB8fHx8MTc1NTc0OTk0Mnww&ixlib=rb-4.1.0&q=80&w=1080" alt="A Woman Holding a Jar of Cream on Her Face">
+                    <h3 class="mt-4 font-semibold text-lg">Radiance Booster</h3>
+                    <p class="text-sm text-gray-600">Enhance your natural glow with our rejuvenating cream.</p>
+                    <p class="mt-2 font-bold">$39.99</p>
+                    <button class="mt-4 w-full bg-black text-white rounded-lg py-2 hover:bg-black/80 transition-colors">Add to Cart</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Reviews Section -->
+    <section id="reviews" class="py-16">
+        <div class="mx-auto sm:px-7 px-4 max-w-screen-xl">
+            <h2 class="text-3xl md:text-5xl font-bold text-center pb-10">
+                Customer Reviews
+            </h2>
+            <div class="swiper">
+                <div class="swiper-wrapper">
+                    <!-- Review Slide 1 -->
+                    <div class="swiper-slide p-4">
+                        <div class="bg-white rounded-lg p-6 shadow">
+                            <p class="text-gray-600 italic">
+                                "Beauty Haven exceeded my expectations! The quality and range of products are top notch and the service is exceptional."
+                            </p>
+                            <div class="flex items-center mt-4">
+                                <img src="https://via.placeholder.com/40" alt="Reviewer" class="rounded-full w-10 h-10">
+                                <div class="ml-3">
+                                    <p class="font-semibold">Alice M.</p>
+                                    <p class="text-sm text-gray-500">Verified Buyer</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- Review Slide 2 -->
+                    <div class="swiper-slide p-4">
+                        <div class="bg-white rounded-lg p-6 shadow">
+                            <p class="text-gray-600 italic">
+                                "I love the detailed product descriptions and the ease of shopping. Highly recommended for all beauty enthusiasts!"
+                            </p>
+                            <div class="flex items-center mt-4">
+                                <img src="https://via.placeholder.com/40" alt="Reviewer" class="rounded-full w-10 h-10">
+                                <div class="ml-3">
+                                    <p class="font-semibold">Sophie L.</p>
+                                    <p class="text-sm text-gray-500">Regular Customer</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- Review Slide 3 -->
+                    <div class="swiper-slide p-4">
+                        <div class="bg-white rounded-lg p-6 shadow">
+                            <p class="text-gray-600 italic">
+                                "The shopping cart and checkout process were so seamless. A must-visit site for anyone passionate about beauty."
+                            </p>
+                            <div class="flex items-center mt-4">
+                                <img src="https://via.placeholder.com/40" alt="Reviewer" class="rounded-full w-10 h-10">
+                                <div class="ml-3">
+                                    <p class="font-semibold">Jasmine K.</p>
+                                    <p class="text-sm text-gray-500">Loyal Customer</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Blog Section -->
+    <section id="blog" class="py-16 bg-[#f1f1f1]">
+        <div class="mx-auto sm:px-7 px-4 max-w-screen-xl">
+            <h2 class="text-3xl md:text-5xl font-bold text-center pb-10">
+                Beauty Tips &amp; Trends
+            </h2>
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-10">
+                <!-- Blog Post 1 -->
+                <div class="bg-white rounded-lg overflow-hidden shadow" data-aos="fade-up">
+                    <img class="blog-img" src="https://images.unsplash.com/photo-1580680639256-d811d0dc7f98?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3MzQ0MzV8MHwxfHNlYXJjaHwxfHwlMjJjb3NtZXRpY3MlMjJ8ZW58MHx8fHwxNzU1NzQ5OTQyfDA&ixlib=rb-4.1.0&q=80&w=1080" alt="Makeup Tips">
+                    <div class="p-6">
+                        <h3 class="text-xl font-bold mb-2">Top Makeup Trends for 2023</h3>
+                        <p class="text-gray-600">Learn about the colors, textures, and techniques that are taking the beauty industry by storm this year.</p>
+                        <a href="#" class="mt-4 inline-block text-black underline">Read More</a>
+                    </div>
+                </div>
+                <!-- Blog Post 2 -->
+                <div class="bg-white rounded-lg overflow-hidden shadow" data-aos="fade-up" data-aos-delay="100">
+                    <img class="blog-img" src="https://images.unsplash.com/photo-1679584352584-f07655bbadea?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3MzQ0MzV8MHwxfHNlYXJjaHwxMHx8JTIyY29zbWV0aWNzJTIyfGVufDB8fHx8MTc1NTc0OTk0Mnww&ixlib=rb-4.1.0&q=80&w=1080" alt="Skincare Routine">
+                    <div class="p-6">
+                        <h3 class="text-xl font-bold mb-2">Crafting the Perfect Skincare Routine</h3>
+                        <p class="text-gray-600">Discover expert tips on selecting the best products for your skin type and achieving a radiant complexion.</p>
+                        <a href="#" class="mt-4 inline-block text-black underline">Read More</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="py-16">
+        <div class="mx-auto sm:px-7 px-4 max-w-screen-xl">
+            <h2 class="text-3xl md:text-5xl font-bold text-center pb-10">
+                Get in Touch
+            </h2>
+            <div class="flex flex-col md:flex-row gap-10">
+                <div class="md:w-1/2" data-aos="fade-right">
+                    <form class="bg-white p-8 rounded shadow">
+                        <div class="mb-4">
+                            <label class="block text-gray-700 font-semibold mb-2">Name</label>
+                            <input type="text" placeholder="Your Name" class="w-full border rounded px-3 py-2 focus:outline-none">
+                        </div>
+                        <div class="mb-4">
+                            <label class="block text-gray-700 font-semibold mb-2">Email</label>
+                            <input type="email" placeholder="you@example.com" class="w-full border rounded px-3 py-2 focus:outline-none">
+                        </div>
+                        <div class="mb-4">
+                            <label class="block text-gray-700 font-semibold mb-2">Message</label>
+                            <textarea placeholder="Your Message" class="w-full border rounded px-3 py-2 focus:outline-none" rows="4"></textarea>
+                        </div>
+                        <button type="submit" class="w-full bg-black text-white py-2 rounded hover:bg-black/80 transition-colors">Send Message</button>
+                    </form>
+                </div>
+                <div class="md:w-1/2" data-aos="fade-left">
+                    <div class="bg-white p-8 rounded shadow">
+                        <h3 class="text-xl font-bold mb-4">Contact Information</h3>
+                        <p class="mb-2 text-gray-600"><strong>Email:</strong> support@beautyhaven.com</p>
+                        <p class="mb-2 text-gray-600"><strong>Phone:</strong> +1 234 567 890</p>
+                        <p class="mb-2 text-gray-600"><strong>Address:</strong> 123 Beauty Ave, Glamour City, USA</p>
+                        <p class="text-gray-600">We are here to help you with any questions or concerns. Reach out and we’ll happily answer your questions.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-[#f1f1f1] py-10">
+        <div class="mx-auto sm:px-7 px-4 max-w-screen-xl flex items-center">
+            <p class="text-sm text-gray-700">© Copyright 2023 Beauty Haven. All Rights Reserved.</p>
+            <button class="ml-auto bg-black rounded-lg hover:bg-black/80 duration-300 transition-colors border border-transparent px-4 py-2">
+                <i class="bi bi-arrow-up text-white"></i>
+            </button>
+        </div>
+    </footer>
+
+    <script>
+        const swiper = new Swiper('.swiper', {
+            slidesPerView: 3,
+            spaceBetween: 20,
+            loop: true,
+            autoplay: {
+                delay: 5000
+            },
+            breakpoints: {
+                1320: {
+                    slidesPerView: 3
+                },
+                1000: {
+                    slidesPerView: 2
+                },
+                700: {
+                    slidesPerView: 1
+                }
+            }
+        });
+    </script>
+    <script src="https://unpkg.com/aos@next/dist/aos.js"></script>
+    <script>
+        AOS.init();
+    </script>
+</body>
+
+</html>
